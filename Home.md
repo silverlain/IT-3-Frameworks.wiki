@@ -1,0 +1,2 @@
+# [August 2016] Spring Framework---
+An open source application framework and inversion of control container for the Java platform. Its core features can be used by any Java application, but there are extensions for building web applications on top of the Java EE platform. Does not impose any specific programming model, but has become popular as an alternative to or replacement for the Enterprise JavaBeans (EJB) model.
