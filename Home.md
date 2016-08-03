@@ -1,2 +1,2 @@
-# .NET Frameworks and Platforms
-# Java Frameworks and Platforms
+# Enterprise Application Frameworks
+# Web Application Frameworks
