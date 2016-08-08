@@ -1,1 +1,0 @@
-An open-source web application framework for developing Java EE web applications, spun off from the discontinued Apache Struts framework. It uses and extends the Java Servlet API to encourage developers to adopt an MVC architecture.
