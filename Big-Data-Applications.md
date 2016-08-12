@@ -1,3 +1,3 @@
 # Spring XD (August 2016)
 
-Spring XD (eXtreme Data) is a runtime environment comprising a bin directory with servers that can be started up and interacted with via a shell, developed specifically for the ingestion and processing of big data. The runtime can run on a developer machine, on a client's own servers, on AWS EC2, and on Cloud Foundry. The key components of Spring XD are the Admin and Container servers, with single and multi-node operation.
+Spring XD (eXtreme Data) is a runtime environment for Spring comprising a bin directory with servers that can be started up and interacted with via a shell, developed specifically for the ingestion and processing of big data. The runtime can run on a developer machine, on a client's own servers, on AWS EC2, and on Cloud Foundry. The key components of Spring XD are the Admin and Container servers, with single and multi-node operation.
